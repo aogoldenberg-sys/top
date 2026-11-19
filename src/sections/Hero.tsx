@@ -165,7 +165,7 @@ export function Hero() {
                 variant="outline"
                 size="lg"
                 onClick={() => document.querySelector('#services')?.scrollIntoView({ behavior: 'smooth' })}
-                className="border-white/30 text-white hover:bg-white/10 text-lg px-8 py-6"
+                className="bg-transparent border-white/30 text-white hover:bg-white/10 hover:text-white text-lg px-8 py-6"
               >
                 Узнать больше
               </Button>
